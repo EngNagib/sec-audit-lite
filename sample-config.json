@@ -1,0 +1,7 @@
+{
+  "host": "web-01",
+  "ssh_password_auth": true,
+  "debug_mode": true,
+  "backups_enabled": false,
+  "tls_enabled": true
+}
